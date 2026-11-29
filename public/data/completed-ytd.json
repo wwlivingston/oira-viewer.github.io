@@ -1,7 +1,7 @@
 {
   "source": "EO_RULE_COMPLETED_YTD.xml",
-  "generated_at": "2026-11-28T19:44:29.697Z",
-  "count": 847,
+  "generated_at": "2026-11-29T20:10:27.135Z",
+  "count": 848,
   "rules": [
     {
       "AGENCY_CODE": "0331",
@@ -7153,6 +7153,29 @@
       "FEDERALISM_IMPLICATIONS": "No",
       "TCJA": "No",
       "REGULATORY_FLEXIBILITY_ANALYSIS": "Undetermined",
+      "SMALL_ENTITIES_AFFECTED": "",
+      "DATE_PUBLISHED": ""
+    },
+    {
+      "AGENCY_CODE": "1117",
+      "RIN": "1117-AB40",
+      "TITLE": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+      "STAGE": "Final Rule",
+      "ECONOMICALLY_SIGNIFICANT": "No",
+      "DATE_RECEIVED": "2026-08-25",
+      "LEGAL_DEADLINE": "Statutory",
+      "DATE_COMPLETED": "2026-11-27",
+      "DECISION": "Consistent with Change",
+      "MAJOR": "No",
+      "HOMELAND_SECURITY": "No",
+      "INTERNATIONAL_IMPACTS": "No",
+      "HEALTH_CARE_ACT": "No",
+      "DODD_FRANK_ACT": "No",
+      "PANDEMIC_RESPONSE": "No",
+      "UNFUNDED_MANDATES": "No",
+      "FEDERALISM_IMPLICATIONS": "No",
+      "TCJA": "No",
+      "REGULATORY_FLEXIBILITY_ANALYSIS": "No",
       "SMALL_ENTITIES_AFFECTED": "",
       "DATE_PUBLISHED": ""
     },
