@@ -1,7 +1,7 @@
 {
   "source": "EO_RULE_COMPLETED_YTD.xml",
-  "generated_at": "2026-12-10T02:40:10.596Z",
-  "count": 882,
+  "generated_at": "2026-12-11T05:34:25.393Z",
+  "count": 883,
   "rules": [
     {
       "AGENCY_CODE": "0331",
@@ -17366,6 +17366,29 @@
       "TCJA": "No",
       "REGULATORY_FLEXIBILITY_ANALYSIS": "Undetermined",
       "SMALL_ENTITIES_AFFECTED": "Businesses",
+      "DATE_PUBLISHED": ""
+    },
+    {
+      "AGENCY_CODE": "3084",
+      "RIN": "3084-ZA04",
+      "TITLE": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
+      "STAGE": "Notice",
+      "ECONOMICALLY_SIGNIFICANT": "No",
+      "DATE_RECEIVED": "2026-11-20",
+      "LEGAL_DEADLINE": "None",
+      "DATE_COMPLETED": "2026-12-09",
+      "DECISION": "Consistent with Change",
+      "MAJOR": "No",
+      "HOMELAND_SECURITY": "No",
+      "INTERNATIONAL_IMPACTS": "Yes",
+      "HEALTH_CARE_ACT": "No",
+      "DODD_FRANK_ACT": "No",
+      "PANDEMIC_RESPONSE": "No",
+      "UNFUNDED_MANDATES": "No",
+      "FEDERALISM_IMPLICATIONS": "No",
+      "TCJA": "No",
+      "REGULATORY_FLEXIBILITY_ANALYSIS": "No",
+      "SMALL_ENTITIES_AFFECTED": "",
       "DATE_PUBLISHED": ""
     },
     {
