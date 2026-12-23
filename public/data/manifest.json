@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-22T18:57:57.879Z",
+  "generated_at": "2026-12-23T18:50:19.748Z",
   "sources": {
     "fr-index": {
       "file": "fr-index.json",
-      "rin_count": 6531,
-      "doc_count": 15348,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "rin_count": 6544,
+      "doc_count": 15362,
+      "updated_at": "2026-12-23T18:50:19.748Z"
     },
     "fr-by-rin": {
       "file": "fr-by-rin.json",
-      "rin_count": 3606,
-      "doc_count": 5974,
-      "updated_at": "2026-12-22T18:58:00.115Z"
+      "rin_count": 3612,
+      "doc_count": 5975,
+      "updated_at": "2026-12-23T18:50:23.159Z"
     },
     "fr-fuzzy-matches": {
       "file": "fr-fuzzy-matches.json",
-      "match_count": 292,
-      "updated_at": "2026-12-22T18:58:00.653Z"
+      "match_count": 298,
+      "updated_at": "2026-12-23T18:50:23.680Z"
     },
     "under-review": {
       "file": "under-review.json",
-      "count": 174,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "count": 172,
+      "updated_at": "2026-12-23T18:50:19.748Z"
     },
     "completed-ytd": {
       "file": "completed-ytd.json",
-      "count": 941,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "count": 955,
+      "updated_at": "2026-12-23T18:50:19.748Z"
     },
     "completed-30d": {
       "file": "completed-30d.json",
-      "count": 121,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "count": 125,
+      "updated_at": "2026-12-23T18:50:19.748Z"
     },
     "agencies": {
       "file": "agencies.json",
       "count": 448,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "updated_at": "2026-12-23T18:50:19.748Z"
     }
   },
   "historical": {
@@ -134,8 +134,8 @@
     },
     "2026": {
       "file": "fr-2026.json",
-      "count": 2620,
-      "updated_at": "2026-12-22T18:57:57.879Z"
+      "count": 2647,
+      "updated_at": "2026-12-23T18:50:19.748Z"
     }
   }
 }
