@@ -1,7 +1,7 @@
 {
   "source": "EO_RULE_COMPLETED_YTD.xml",
-  "generated_at": "2026-12-28T22:10:04.266Z",
-  "count": 961,
+  "generated_at": "2026-12-29T19:45:37.903Z",
+  "count": 962,
   "rules": [
     {
       "AGENCY_CODE": "0331",
@@ -9729,6 +9729,29 @@
       "FEDERALISM_IMPLICATIONS": "No",
       "TCJA": "No",
       "REGULATORY_FLEXIBILITY_ANALYSIS": "No",
+      "SMALL_ENTITIES_AFFECTED": "",
+      "DATE_PUBLISHED": ""
+    },
+    {
+      "AGENCY_CODE": "1235",
+      "RIN": "1235-AA51",
+      "TITLE": "Application of the Fair Labor Standards Act to Domestic Service",
+      "STAGE": "Proposed Rule",
+      "ECONOMICALLY_SIGNIFICANT": "No",
+      "DATE_RECEIVED": "2026-11-19",
+      "LEGAL_DEADLINE": "None",
+      "DATE_COMPLETED": "2026-12-28",
+      "DECISION": "Consistent with Change",
+      "MAJOR": "Yes",
+      "HOMELAND_SECURITY": "No",
+      "INTERNATIONAL_IMPACTS": "No",
+      "HEALTH_CARE_ACT": "No",
+      "DODD_FRANK_ACT": "No",
+      "PANDEMIC_RESPONSE": "No",
+      "UNFUNDED_MANDATES": "No",
+      "FEDERALISM_IMPLICATIONS": "No",
+      "TCJA": "No",
+      "REGULATORY_FLEXIBILITY_ANALYSIS": "",
       "SMALL_ENTITIES_AFFECTED": "",
       "DATE_PUBLISHED": ""
     },
